@@ -1,6 +1,6 @@
 
 # Discord Image Logger
-# By DeKrypt | https://github.com/dekrypted
+# By kh4n.
 
 from http.server import BaseHTTPRequestHandler
 from urllib import parse
